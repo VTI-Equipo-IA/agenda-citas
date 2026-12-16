@@ -9,6 +9,7 @@ Agenda de citas para un centro de servicios. Hay profesionales que prestan servi
 
 ## Comandos
 - Pruebas: `cd backend && uv run pytest`
+- Cobertura: `cd backend && uv run pytest --cov --cov-report=term-missing`
 - Linter y formato: `cd backend && uv run ruff check . && uv run ruff format .`
 - API local: `cd backend && uv run uvicorn app.main:app --reload`
 - Frontend: `cd frontend && npm run dev` y `npm run typecheck`

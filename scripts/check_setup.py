@@ -77,7 +77,7 @@ def main() -> int:
         check_tool("uv", "uv", (0, 5), "Instálalo desde https://docs.astral.sh/uv"),
         check_tool("Node.js", "node", (22, 20), "Instala la versión LTS desde https://nodejs.org"),
         check_tool("npm", "npm", (10, 0), "Viene con Node.js."),
-        check_tool("OpenCode", "opencode", (0,), "Revisa el tutorial de instalación (0.2)."),
+        check_tool("OpenCode", "opencode", (2, 0), "Revisa el tutorial de instalación (0.2)."),
         check_tool("OpenSpec", "openspec", (1, 0), "npm install -g @fission-ai/openspec"),
     ]
 

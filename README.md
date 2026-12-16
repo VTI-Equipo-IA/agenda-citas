@@ -12,7 +12,7 @@ Proyecto de práctica del curso **Técnicas de desarrollo con Inteligencia Artif
 
 ## Requisitos
 
-Python 3.12, [uv](https://docs.astral.sh/uv), Node.js 22.20 o superior, git, OpenCode y OpenSpec. El módulo 0 explica cómo instalarlos.
+Python 3.12, [uv](https://docs.astral.sh/uv), Node.js 22.20 o superior, git, OpenCode 2.0 o superior y OpenSpec 1.0 o superior. El módulo 0 explica cómo instalarlos.
 
 ## Puesta en marcha
 
@@ -56,7 +56,7 @@ frontend/           interfaz mínima (TypeScript, Vite)
 openspec/specs/     especificaciones vigentes del sistema
 .opencode/          comandos y skills de OpenSpec para OpenCode
 AGENTS.md           contexto e instrucciones para el agente
-scripts/            utilidades (verificación del entorno)
+scripts/            utilidades (verificación del entorno, preparación de la unidad 3.5)
 ```
 
 ## Qué hace hoy el sistema
@@ -71,4 +71,6 @@ El detalle está en `openspec/specs/`. Lo que falta (búsquedas, reglas de cance
 
 - Trabaja cada actividad en una rama propia (`git switch -c nombre-de-la-rama`).
 - Antes de integrar un cambio, las pruebas deben pasar (`uv run pytest`).
+- Para medir la cobertura de las pruebas, ejecuta `uv run pytest --cov --cov-report=term-missing` en `backend/`.
 - GitHub Actions corre el linter, las pruebas y la validación de especificaciones en cada push y PR.
+- En la unidad 3.5 trabajas sin especificaciones. Crea la rama desde `main` y ejecuta `python scripts/preparar_experimento_a.py`, que quita de esa rama las especificaciones y los comandos y skills de OpenSpec. La rama de la unidad 3.6 se crea desde `main` sin ese paso.
