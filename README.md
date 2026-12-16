@@ -4,7 +4,7 @@ Proyecto de práctica del curso **Técnicas de desarrollo con Inteligencia Artif
 
 ## Cómo obtener tu copia
 
-1. En GitHub, presiona **Use this template** y luego **Create a new repository**. Créalo en tu cuenta.
+1. En GitHub, presiona **Use this template** y luego **Create a new repository**. Créalo en tu cuenta y márcalo como **Private**, para que tu trabajo no quede a la vista de otras personas.
 2. Clona **tu** repositorio, no este:
    ```bash
    git clone https://github.com/<tu-usuario>/<tu-repositorio>.git
@@ -72,5 +72,6 @@ El detalle está en `openspec/specs/`. Lo que falta (búsquedas, reglas de cance
 - Trabaja cada actividad en una rama propia (`git switch -c nombre-de-la-rama`).
 - Antes de integrar un cambio, las pruebas deben pasar (`uv run pytest`).
 - Para medir la cobertura de las pruebas, ejecuta `uv run pytest --cov --cov-report=term-missing` en `backend/`.
+- Al final del curso entregas este repositorio. Como es privado, invita con permiso de lectura a la cuenta de GitHub del equipo docente que se indica en la plataforma (*Settings → Collaborators*) y pega la dirección del repositorio en el formulario de entrega.
 - GitHub Actions corre el linter, las pruebas y la validación de especificaciones en cada push y PR.
 - En la unidad 3.5 trabajas sin especificaciones. Crea la rama desde `main` y ejecuta `python scripts/preparar_experimento_a.py`, que quita de esa rama las especificaciones y los comandos y skills de OpenSpec. La rama de la unidad 3.6 se crea desde `main` sin ese paso.
